@@ -1,0 +1,4 @@
+service=auth user=alice latency=142ms status=200
+service=billing user=bob latency=620ms status=500
+service=orders user=charlie latency=85ms status=200
+service=billing user=bob latency=740ms status=500

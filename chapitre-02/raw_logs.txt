@@ -1,0 +1,5 @@
+user=alice endpoint=/login duration=45 status=200
+user=bob endpoint=/pay duration=620 status=500
+user=charlie endpoint=/cart duration=110 status=404
+user=bob endpoint=/pay duration=740 status=500
+user=diana endpoint=/export duration=310 status=200
