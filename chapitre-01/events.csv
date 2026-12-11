@@ -1,0 +1,8 @@
+timestamp,user,action,status,ms
+2026-12-11T09:00:01Z,alice,login,200,45
+2026-12-11T09:00:04Z,bob,checkout,500,620
+2026-12-11T09:00:06Z,alice,fetch_orders,200,88
+2026-12-11T09:00:09Z,charlie,checkout,404,110
+2026-12-11T09:00:11Z,bob,checkout,500,740
+2026-12-11T09:00:15Z,diana,export_csv,200,310
+2026-12-11T09:00:18Z,bob,login,401,52
